@@ -1,6 +1,4 @@
-# Mini Compiler – AST & Three-Address Code (TAC)
-
-Este repositorio implementa un **mini-compilador educativo** en Python que:
+Este repositorio implementa un **mini-compilador** en Python que:
 
 - Usa una **gramática tipo C/Java** reducida (asignaciones y expresiones aritméticas).
 - Construye un **AST (Árbol de Sintaxis Abstracta)**.
@@ -12,8 +10,6 @@ Este repositorio implementa un **mini-compilador educativo** en Python que:
 ```text
 .
 ├── README.md
-├── LICENSE
-├── .gitignore
 ├── docs
 │   ├── grammar.md
 │   ├── etds.md
@@ -62,9 +58,3 @@ a = t2
 - `src/main.py`: Punto de entrada; crea un AST de ejemplo y genera TAC.
 - `tests/test_codegen.py`: Prueba unitaria básica para validar el generador de TAC.
 
-## Próximas extensiones sugeridas
-
-- Implementar un **parser** real (por ejemplo con `ply` o `lark`).
-- Agregar **tipos** (int, float) y chequeo de tipos.
-- Manejar **expresiones booleanas** y **saltos condicionales**.
-- Generar código para una **máquina virtual** o backend específico.
